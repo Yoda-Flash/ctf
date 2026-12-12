@@ -65,11 +65,19 @@ Inspecting the operations once more, I also found that the direct assignment onl
 
 The second step is the standard backward pass, where I start reversing from the last operation once I hit the code instruction that loads the next input character, ignoring the direct assignment and Or operations. 
 
+<<<<<<< HEAD
 ![alt text](assets/image-14.png)
 
 After doing this for each character starting from the first, I yielded the correct sequence!
 
 ![alt text](assets/image-10.png)
+=======
+![alt text](image-14.png)
+
+After doing this for each character starting from the first, I yielded the correct sequence!
+
+![alt text](image-10.png)
+>>>>>>> be388da82217967f3489ee3b40079adb9eafc0fd
 
 ## Thoughts
 Maybe it's because this was my first CTF challenge solved, but I feel like this was not very mildly hidden (though I get that the initials VM are a play on Virtual Machine). But I did have a lot of fun while contemplating the solution, and was quite excited whenever I got a new lead. The satisfaction when I solved the challenge after hours of bashing my head against the wall was unmatched. 
